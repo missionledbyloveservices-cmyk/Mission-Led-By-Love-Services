@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Mission Led by Love Services — professional, affordable lawn care for residential and commercial properties. Service revenue supports community initiatives." />
+  <title>Mission Led by Love Services</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/">
+        <span class="logo" aria-hidden="true">♥🌿</span>
+        <span class="brand-text">Mission Led by Love Services</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#donations">Support</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="inner">
+        <h1>Professional Lawn Care That Gives Back</h1>
+        <p class="lede">We provide professional, affordable lawn care services for residential and commercial properties while supporting local community initiatives.</p>
+        <p><a class="btn" href="#contact">Request a Free Quote</a></p>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="inner grid">
+        <article class="card" aria-labelledby="s1">
+          <h3 id="s1">Lawn Mowing & Edging</h3>
+          <p>Consistent lawn mowing and precise edging to enhance curb appeal and maintain healthy turf.</p>
+        </article>
+
+        <article class="card" aria-labelledby="s2">
+          <h3 id="s2">Trimming & Property Clean-Up</h3>
+          <p>Shrub trimming, debris removal, and property clean-up to keep your outdoor spaces neat.</p>
+        </article>
+
+        <article class="card" aria-labelledby="s3">
+          <h3 id="s3">Weed Control</h3>
+          <p>Targeted weed control solutions that protect landscaping and promote long-term turf health.</p>
+        </article>
+
+        <article class="card" aria-labelledby="s4">
+          <h3 id="s4">Seasonal Lawn Maintenance</h3>
+          <p>Spring, summer, and fall maintenance tailored to local climate and seasonal needs.</p>
+        </article>
+
+        <article class="card" aria-labelledby="s5">
+          <h3 id="s5">Gutter Cleaning</h3>
+          <p>Reliable gutter cleaning to protect your property from water damage and debris buildup.</p>
+        </article>
+
+        <article class="card" aria-labelledby="s6">
+          <h3 id="s6">Trash Pick-Up</h3>
+          <p>Efficient trash and debris removal for residential neighborhoods and commercial properties.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="donations" class="section donations">
+      <div class="inner">
+        <h2>Support Our Mission</h2>
+        <p>Mission Led by Love Services is more than a lawn care company—we're mission-driven, committed to uplifting communities through dignity, compassion, and service. Service revenue helps fund nonprofit initiatives supporting families and neighborhoods.</p>
+        <h3>Ways to Give</h3>
+        <ul>
+          <li>Schedule lawn services that directly fund nonprofit work</li>
+          <li>One-time or recurring donations</li>
+          <li>Community partnerships and sponsorships</li>
+        </ul>
+        <p><em>Your support helps turn everyday services into lasting change.</em></p>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="inner split">
+        <div>
+          <h2>Contact & Quote Request</h2>
+          <p><strong>Michael L. Smith</strong></p>
+          <p>📞 Telephone: <a href="tel:+17579446928">757-944-6928</a></p>
+          <p>✉️ Email: <a href="mailto:MLS1499103@gmail.com">MLS1499103@gmail.com</a></p>
+        </div>
+
+        <div>
+          <h3>Request a Free Quote</h3>
+          <!-- Add data-netlify="true" and a hidden form-name input if you choose Netlify Forms -->
+          <form id="quoteForm" class="form" method="post" action="#" novalidate>
+            <input type="hidden" name="form-name" value="quote" />
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Full Name" required />
+
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="(555) 555-5555" required />
+
+            <label for="address">Property Address</label>
+            <input id="address" name="address" type="text" placeholder="Street, City, State" />
+
+            <label for="service">Select Service</label>
+            <select id="service" name="service" required>
+              <option value="">Select Service</option>
+              <option>Lawn Mowing & Edging</option>
+              <option>Trimming & Clean-Up</option>
+              <option>Weed Control</option>
+              <option>Seasonal Maintenance</option>
+              <option>Gutter Cleaning</option>
+              <option>Trash Pick-Up</option>
+            </select>
+
+            <label for="notes">Tell us about your lawn or project</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Details..."></textarea>
+
+            <button type="submit" class="btn">Request Quote</button>
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="inner">
+        <h2>Support Your Lawn. Support Your Community.</h2>
+        <p>Every service you choose helps fund meaningful nonprofit work.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>&copy; 2026 Mission Led by Love Services | Purpose-Driven | Locally Owned</p>
+      <p><em>Logo Concept:</em> Heart + Leaf + Shield (Love, Growth, Trust)</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
